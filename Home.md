@@ -1,0 +1,2 @@
+
+Are you searching for [hostel rooms for boys & girls in Jaipur](http://patadekho.com/search.php?bcity=Jaipur&keyname=Hostel)? Find at patadekho.com here user will get well known hostels at affordable price with good facility to students.
